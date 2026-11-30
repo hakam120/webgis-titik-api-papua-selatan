@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gmd:MD_Metadata xmlns:gmd="http://www.isotc211.org/2005/gmd" xmlns:gco="http://www.isotc211.org/2005/gco" xmlns:gml="http://www.opengis.net/gml" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <gmd:fileIdentifier><gco:CharacterString>emisi_2026_tco2e_per_ha_100m</gco:CharacterString></gmd:fileIdentifier>
+  <gmd:language><gmd:LanguageCode codeList="http://www.loc.gov/standards/iso639-2/" codeListValue="ind">ind</gmd:LanguageCode></gmd:language>
+  <gmd:characterSet><gmd:MD_CharacterSetCode codeList="http://standards.iso.org/iso/19139/resources/gmxCodelists.xml#MD_CharacterSetCode" codeListValue="utf8">utf8</gmd:MD_CharacterSetCode></gmd:characterSet>
+  <gmd:hierarchyLevel><gmd:MD_ScopeCode codeList="http://standards.iso.org/iso/19139/resources/gmxCodelists.xml#MD_ScopeCode" codeListValue="dataset">dataset</gmd:MD_ScopeCode></gmd:hierarchyLevel>
+  <gmd:contact>
+    <gmd:CI_ResponsibleParty>
+      <gmd:individualName><gco:CharacterString>K05 Kelompok 3 (Rizki Maulana, Muhammad Hakam Al-Asyam, Nurrachman Alwy Sumintardja, Hafzulh Usmu Alfalah, Fauzan Rizki)</gco:CharacterString></gmd:individualName>
+      <gmd:organisationName><gco:CharacterString>Teknik Geodesi dan Geomatika, Institut Teknologi Bandung</gco:CharacterString></gmd:organisationName>
+      <gmd:role><gmd:CI_RoleCode codeList="http://standards.iso.org/iso/19139/resources/gmxCodelists.xml#CI_RoleCode" codeListValue="originator">originator</gmd:CI_RoleCode></gmd:role>
+    </gmd:CI_ResponsibleParty>
+  </gmd:contact>
+  <gmd:dateStamp><gco:Date>2026-11-17</gco:Date></gmd:dateStamp>
+  <gmd:metadataStandardName><gco:CharacterString>ISO 19115:2003/19139</gco:CharacterString></gmd:metadataStandardName>
+  <gmd:metadataStandardVersion><gco:CharacterString>1.0</gco:CharacterString></gmd:metadataStandardVersion>
+  <gmd:referenceSystemInfo><gmd:MD_ReferenceSystem><gmd:referenceSystemIdentifier><gmd:RS_Identifier>
+    <gmd:code><gco:CharacterString>EPSG:32754</gco:CharacterString></gmd:code><gmd:codeSpace><gco:CharacterString>EPSG</gco:CharacterString></gmd:codeSpace>
+  </gmd:RS_Identifier></gmd:referenceSystemIdentifier></gmd:MD_ReferenceSystem></gmd:referenceSystemInfo>
+  <gmd:identificationInfo>
+    <gmd:MD_DataIdentification>
+      <gmd:citation><gmd:CI_Citation>
+        <gmd:title><gco:CharacterString>Perkiraan emisi kebakaran Januari-September 2026 Papua Selatan (t CO2e per ha, 100 m)</gco:CharacterString></gmd:title>
+        <gmd:date><gmd:CI_Date><gmd:date><gco:Date>2026-11-17</gco:Date></gmd:date><gmd:dateType><gmd:CI_DateTypeCode codeList="http://standards.iso.org/iso/19139/resources/gmxCodelists.xml#CI_DateTypeCode" codeListValue="creation">creation</gmd:CI_DateTypeCode></gmd:dateType></gmd:CI_Date></gmd:date>
+        <gmd:edition><gco:CharacterString>2.0</gco:CharacterString></gmd:edition>
+      </gmd:CI_Citation></gmd:citation>
+      <gmd:abstract><gco:CharacterString>Raster Float32 skenario tengah: area terbakar MODIS MCD64A1 2026 x konsumsi bahan bakar per tutupan lahan ESA WorldCover, dengan tutupan pohon dibedakan menurut penutup lahan KLHK (hutan primer 83,9, sekunder 42,2, non-hutan/savana berpohon 4,6 t/ha; IPCC 2006 Vol. 4 Tabel 2.4) x faktor emisi (Tabel 2.5), ditambah tanah gambut (fraksi Peat-ML x 155 t/ha; IPCC 2013 Wetlands Supplement Tabel 2.6-2.7); GWP-100 AR5 (CH4 28, N2O 265). 0 = tidak terbakar, NaN = di luar provinsi. Total: 21.66 juta t CO2e (rentang skenario 1.25-50.84).</gco:CharacterString></gmd:abstract>
+      <gmd:purpose><gco:CharacterString>Mendukung mitigasi karhutla dan menjadi produk model PjBL SIG 2026 (luaran 2).</gco:CharacterString></gmd:purpose>
+      <gmd:status><gmd:MD_ProgressCode codeList="http://standards.iso.org/iso/19139/resources/gmxCodelists.xml#MD_ProgressCode" codeListValue="completed">completed</gmd:MD_ProgressCode></gmd:status>
+      <gmd:pointOfContact>
+        <gmd:CI_ResponsibleParty>
+          <gmd:organisationName><gco:CharacterString>K05 Kelompok 3 (Rizki Maulana, Muhammad Hakam Al-Asyam, Nurrachman Alwy Sumintardja, Hafzulh Usmu Alfalah, Fauzan Rizki)</gco:CharacterString></gmd:organisationName>
+          <gmd:role><gmd:CI_RoleCode codeList="http://standards.iso.org/iso/19139/resources/gmxCodelists.xml#CI_RoleCode" codeListValue="pointOfContact">pointOfContact</gmd:CI_RoleCode></gmd:role>
+        </gmd:CI_ResponsibleParty>
+      </gmd:pointOfContact>
+      <gmd:descriptiveKeywords><gmd:MD_Keywords>
+            <gmd:keyword><gco:CharacterString>kebakaran hutan dan lahan</gco:CharacterString></gmd:keyword>
+            <gmd:keyword><gco:CharacterString>karhutla</gco:CharacterString></gmd:keyword>
+            <gmd:keyword><gco:CharacterString>titik api</gco:CharacterString></gmd:keyword>
+            <gmd:keyword><gco:CharacterString>bahaya kebakaran</gco:CharacterString></gmd:keyword>
+            <gmd:keyword><gco:CharacterString>random forest</gco:CharacterString></gmd:keyword>
+            <gmd:keyword><gco:CharacterString>rasio frekuensi</gco:CharacterString></gmd:keyword>
+            <gmd:keyword><gco:CharacterString>AHP</gco:CharacterString></gmd:keyword>
+            <gmd:keyword><gco:CharacterString>Papua Selatan</gco:CharacterString></gmd:keyword>
+            <gmd:keyword><gco:CharacterString>Merauke</gco:CharacterString></gmd:keyword>
+            <gmd:keyword><gco:CharacterString>SIG</gco:CharacterString></gmd:keyword>
+      </gmd:MD_Keywords></gmd:descriptiveKeywords>
+      <gmd:resourceConstraints><gmd:MD_LegalConstraints>
+        <gmd:useLimitation><gco:CharacterString>Produk akademik (PjBL SIG 2026), bukan peta resmi pemerintah. Lisensi CC BY 4.0. Wajib mencantumkan atribusi sumber: NASA FIRMS, MODIS MCD64A1 (NASA LP DAAC), BIG Satu Peta/KLHK, ESA WorldCover (CC BY 4.0), Hansen/UMD GFC (CC BY 4.0), JRC Global Surface Water, CHIRPS, DEMNAS (BIG, Ina-Geoportal), Copernicus DEM (ESA), ERA5-Land (Copernicus Climate Change Service) dan CEMS Fire Weather Index (Copernicus Emergency Management Service), Peat-ML (CC BY 4.0), GHSL (JRC), Meta HRSL dan WorldPop (CC BY 4.0), Google Open Buildings (CC BY 4.0/ODbL), BPS, geoBoundaries, dan (c) kontributor OpenStreetMap (ODbL).</gco:CharacterString></gmd:useLimitation>
+      </gmd:MD_LegalConstraints></gmd:resourceConstraints>
+      <gmd:spatialRepresentationType><gmd:MD_SpatialRepresentationTypeCode codeList="http://standards.iso.org/iso/19139/resources/gmxCodelists.xml#MD_SpatialRepresentationTypeCode" codeListValue="grid">grid</gmd:MD_SpatialRepresentationTypeCode></gmd:spatialRepresentationType>
+      <gmd:spatialResolution><gmd:MD_Resolution><gmd:distance><gco:Distance uom="m">100</gco:Distance></gmd:distance></gmd:MD_Resolution></gmd:spatialResolution>
+      <gmd:language><gmd:LanguageCode codeList="http://www.loc.gov/standards/iso639-2/" codeListValue="ind">ind</gmd:LanguageCode></gmd:language>
+      <gmd:topicCategory><gmd:MD_TopicCategoryCode>environment</gmd:MD_TopicCategoryCode></gmd:topicCategory>
+      <gmd:topicCategory><gmd:MD_TopicCategoryCode>geoscientificInformation</gmd:MD_TopicCategoryCode></gmd:topicCategory>
+      <gmd:extent><gmd:EX_Extent>
+        <gmd:description><gco:CharacterString>Provinsi Papua Selatan (Kabupaten Merauke, Mappi, Boven Digoel, Asmat)</gco:CharacterString></gmd:description>
+        <gmd:geographicElement><gmd:EX_GeographicBoundingBox>
+          <gmd:westBoundLongitude><gco:Decimal>137.25</gco:Decimal></gmd:westBoundLongitude>
+          <gmd:eastBoundLongitude><gco:Decimal>141.05</gco:Decimal></gmd:eastBoundLongitude>
+          <gmd:southBoundLatitude><gco:Decimal>-9.15</gco:Decimal></gmd:southBoundLatitude>
+          <gmd:northBoundLatitude><gco:Decimal>-4.25</gco:Decimal></gmd:northBoundLatitude>
+        </gmd:EX_GeographicBoundingBox></gmd:geographicElement>
+        <gmd:temporalElement><gmd:EX_TemporalExtent><gmd:extent><gml:TimePeriod gml:id="periode"><gml:beginPosition>2015-01-01</gml:beginPosition><gml:endPosition>2026-11-17</gml:endPosition></gml:TimePeriod></gmd:extent></gmd:EX_TemporalExtent></gmd:temporalElement>
+      </gmd:EX_Extent></gmd:extent>
+    </gmd:MD_DataIdentification>
+  </gmd:identificationInfo>
+  <gmd:distributionInfo><gmd:MD_Distribution>
+    <gmd:distributionFormat><gmd:MD_Format><gmd:name><gco:CharacterString>GeoTIFF (Float32, Deflate)</gco:CharacterString></gmd:name><gmd:version><gco:CharacterString>-</gco:CharacterString></gmd:version></gmd:MD_Format></gmd:distributionFormat>
+    <gmd:transferOptions><gmd:MD_DigitalTransferOptions><gmd:onLine><gmd:CI_OnlineResource><gmd:linkage><gmd:URL>raster/emisi_2026_tco2e_per_ha_100m.tif</gmd:URL></gmd:linkage></gmd:CI_OnlineResource></gmd:onLine></gmd:MD_DigitalTransferOptions></gmd:transferOptions>
+  </gmd:MD_Distribution></gmd:distributionInfo>
+  <gmd:dataQualityInfo><gmd:DQ_DataQuality>
+    <gmd:scope><gmd:DQ_Scope><gmd:level><gmd:MD_ScopeCode codeList="http://standards.iso.org/iso/19139/resources/gmxCodelists.xml#MD_ScopeCode" codeListValue="dataset">dataset</gmd:MD_ScopeCode></gmd:level></gmd:DQ_Scope></gmd:scope>
+    <gmd:report><gmd:DQ_QuantitativeAttributeAccuracy>
+      <gmd:nameOfMeasure><gco:CharacterString>Area Under ROC Curve (AUC), validasi temporal</gco:CharacterString></gmd:nameOfMeasure>
+      <gmd:result><gmd:DQ_QuantitativeResult><gmd:valueUnit xlink:href="http://www.opengis.net/def/uom/OGC/1.0/unity"/><gmd:value><gco:Record>AUC uji titik api 2023-2025: RF = 0.915, FR = 0.875, AHP = 0.859, Peta Rawan KLHK = 0.626. AUC titik api 2026: RF = 0.799, FR = 0.749, AHP = 0.768. AUC area terbakar MCD64A1 2023-2025: RF = 0.920, FR = 0.913.</gco:Record></gmd:value></gmd:DQ_QuantitativeResult></gmd:result>
+    </gmd:DQ_QuantitativeAttributeAccuracy></gmd:report>
+    <gmd:lineage><gmd:LI_Lineage><gmd:statement><gco:CharacterString>Sumber kejadian: titik api NASA FIRMS VIIRS S-NPP 375 m 2015-2025 (type=0) untuk latih (2015-2022) dan uji (2023-2025); titik api FIRMS 2026 (VIIRS S-NPP/NOAA-20/NOAA-21, MODIS; arsip dan NRT); area terbakar MODIS MCD64A1 v6.1 (Microsoft Planetary Computer) 2015-2026 sebagai uji independen.
+Parameter (15): tutupan lahan ESA WorldCover 2021; curah hujan CHIRPS v3 rata-rata Agustus-November 2015-2022; suhu udara dan kelembapan relatif 2 m ERA5-Land (Copernicus CDS, 0,1 derajat) rata-rata Agustus-November 2015-2022; Fire Weather Index harian CEMS fire historical v4.1 (Copernicus EWDS, 0,25 derajat) rata-rata Agustus-November 2015-2022; fraksi gambut Peat-ML; frekuensi genangan JRC Global Surface Water 1984-2021; jarak ke permukiman (GHSL GHS-BUILT-S 2025, &gt; 100 m2 per piksel); jarak ke jalan dan sungai/kanal (OpenStreetMap); jarak ke kehilangan tutupan pohon 2013-2022 (Hansen GFC v1.13); fungsi kawasan hutan dan perizinan (PBPH, izin lokasi/usaha sawit, hutan desa) dari BIG Satu Peta; elevasi dan kemiringan DEMNAS BIG (242 lembar NLP 1:50.000, 0,27 detik busur, EGM2008) yang dirata-rata 11 x 11 piksel, celah pesisir diisi Copernicus DEM GLO-30.
+Proses: grid 100 m WGS 84 / UTM 54S (EPSG:32754); resampling mayoritas/rata-rata 16 sampel per sel, rata-rata blok lalu bilinear untuk DEMNAS dan data iklim, rasterisasi poligon pusat sel untuk data vektor; jarak Euclidean (Felzenszwalb-Huttenlocher). Model: Rasio Frekuensi (jumlah FR), AHP 15x15 (CR = 0.0103), Random Forest (200 pohon, kedalaman maksimum 14, mtry 4, sampel seimbang 30.000 titik api : 30.000 latar, bin kuantil 64). Kelas 1-5 dengan Natural Breaks (Jenks). Validasi ROC-AUC pada titik api 2023-2025, titik api 2026 dan area terbakar MCD64A1; pembanding Peta Rawan Karhutla KLHK. Dampak: penduduk Meta HRSL 2020 (30 m) yang dikalibrasi ke Sensus Penduduk 2020 (BPS), bangunan Google Open Buildings v3 dan OSM, fasilitas OSM, gambut, perizinan, taman nasional, sawah, area terbakar 2026, kehilangan hutan 2024-2025 per kabupaten dan kecamatan (batas kecamatan BIG Satu Peta).</gco:CharacterString></gmd:statement></gmd:LI_Lineage></gmd:lineage>
+  </gmd:DQ_DataQuality></gmd:dataQualityInfo>
+</gmd:MD_Metadata>
